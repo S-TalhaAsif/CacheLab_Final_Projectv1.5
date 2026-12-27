@@ -1,0 +1,337 @@
+trace_file,family,variant,input_size,scope,trace_length,experiment,tested_value,capacity_bytes,block_size_bytes,organization,ways,replacement_policy,seed,total_accesses,reads,writes,hits,misses,hit_rate,miss_rate
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,capacity,4096,4096,32,set_associative,4,LRU,42,163872,163840,32,71680,92192,0.43741456746729157,0.5625854325327084
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,capacity,16384,16384,32,set_associative,4,LRU,42,163872,163840,32,81120,82752,0.49502050380785,0.50497949619215
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,capacity,65536,65536,32,set_associative,4,LRU,42,163872,163840,32,81122,82750,0.49503270845537983,0.5049672915446202
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,capacity,262144,262144,32,set_associative,4,LRU,42,163872,163840,32,81122,82750,0.49503270845537983,0.5049672915446202
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,block_size,16,16384,16,set_associative,4,LRU,42,163872,163840,32,80460,83412,0.49099297012302284,0.5090070298769771
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,block_size,32,16384,32,set_associative,4,LRU,42,163872,163840,32,81120,82752,0.49502050380785,0.50497949619215
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,block_size,64,16384,64,set_associative,4,LRU,42,163872,163840,32,81450,82422,0.4970342706502636,0.5029657293497364
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,block_size,128,16384,128,set_associative,4,LRU,42,163872,163840,32,81610,82262,0.498010642452646,0.5019893575473541
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,associativity,1,16384,32,direct_mapped,1,LRU,42,163872,163840,32,80976,82896,0.4941417691857059,0.505858230814294
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,associativity,2,16384,32,set_associative,2,LRU,42,163872,163840,32,81120,82752,0.49502050380785,0.50497949619215
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,associativity,4,16384,32,set_associative,4,LRU,42,163872,163840,32,81120,82752,0.49502050380785,0.50497949619215
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,associativity,8,16384,32,set_associative,8,LRU,42,163872,163840,32,81120,82752,0.49502050380785,0.50497949619215
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,associativity,full,16384,32,fully_associative,512,LRU,42,163872,163840,32,71680,92192,0.43741456746729157,0.5625854325327084
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,replacement,LRU,16384,32,set_associative,4,LRU,7,163872,163840,32,81120,82752,0.49502050380785,0.50497949619215
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,replacement,FIFO,16384,32,set_associative,4,FIFO,7,163872,163840,32,81040,82832,0.49453231790665886,0.5054676820933411
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,replacement,Random,16384,32,set_associative,4,Random,7,163872,163840,32,80899,82973,0.49367189025580943,0.5063281097441906
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,random_seed,11,16384,32,set_associative,4,Random,11,163872,163840,32,80893,82979,0.4936352763132201,0.5063647236867799
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,random_seed,23,16384,32,set_associative,4,Random,23,163872,163840,32,80886,82986,0.49359256004686586,0.5064074399531342
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,random_seed,37,16384,32,set_associative,4,Random,37,163872,163840,32,80916,82956,0.49377562975981254,0.5062243702401875
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,random_seed,53,16384,32,set_associative,4,Random,53,163872,163840,32,80887,82985,0.4935986623706307,0.5064013376293692
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,163872,163840,32,61200,102672,0.37346221441124783,0.6265377855887522
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,163872,163840,32,61440,102432,0.37492677211482134,0.6250732278851787
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,163872,163840,32,75600,88272,0.46133567662565905,0.538664323374341
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,163872,163840,32,76800,87072,0.46865846514352666,0.5313415348564734
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,163872,163840,32,80440,83432,0.49087092364772505,0.509129076352275
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,163872,163840,32,80466,83406,0.4910295840656122,0.5089704159343879
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,163872,163840,32,81354,82518,0.4964484475688342,0.5035515524311658
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,163872,163840,32,81450,82422,0.4970342706502636,0.5029657293497364
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,capacity,4096,4096,32,set_associative,4,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,capacity,16384,16384,32,set_associative,4,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,capacity,65536,65536,32,set_associative,4,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,capacity,262144,262144,32,set_associative,4,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,block_size,16,16384,16,set_associative,4,LRU,42,250912,168960,81952,229144,21768,0.9132444841219233,0.08675551587807677
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,block_size,32,16384,32,set_associative,4,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,block_size,64,16384,64,set_associative,4,LRU,42,250912,168960,81952,245470,5442,0.9783111210304808,0.021688878969519192
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,block_size,128,16384,128,set_associative,4,LRU,42,250912,168960,81952,245630,5282,0.978948794796582,0.02105120520341793
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,associativity,1,16384,32,direct_mapped,1,LRU,42,250912,168960,81952,220758,30154,0.8798224078561409,0.1201775921438592
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,associativity,2,16384,32,set_associative,2,LRU,42,250912,168960,81952,239996,10916,0.9564947073077413,0.04350529269225864
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,associativity,4,16384,32,set_associative,4,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,associativity,8,16384,32,set_associative,8,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,associativity,full,16384,32,fully_associative,512,LRU,42,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,replacement,LRU,16384,32,set_associative,4,LRU,7,250912,168960,81952,240028,10884,0.9566222420609616,0.043377757939038385
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,replacement,FIFO,16384,32,set_associative,4,FIFO,7,250912,168960,81952,238728,12184,0.9514411427113888,0.048558857288611146
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,replacement,Random,16384,32,set_associative,4,Random,7,250912,168960,81952,238218,12694,0.9494085575819411,0.05059144241805892
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,random_seed,11,16384,32,set_associative,4,Random,11,250912,168960,81952,238324,12588,0.9498310164519832,0.050168983548016834
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,random_seed,23,16384,32,set_associative,4,Random,23,250912,168960,81952,238301,12611,0.9497393508481061,0.05026064915189389
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,random_seed,37,16384,32,set_associative,4,Random,37,250912,168960,81952,238325,12587,0.9498350019130213,0.050164998086978704
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,random_seed,53,16384,32,set_associative,4,Random,53,250912,168960,81952,238379,12533,0.9500502168090805,0.04994978319091953
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,250912,168960,81952,157320,93592,0.6269927305190665,0.37300726948093355
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,250912,168960,81952,229144,21768,0.9132444841219233,0.08675551587807677
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,250912,168960,81952,165942,84970,0.6613553755898482,0.33864462441015175
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,250912,168960,81952,245470,5442,0.9783111210304808,0.021688878969519192
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,250912,168960,81952,224607,26305,0.8951624473919143,0.10483755260808571
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,250912,168960,81952,229144,21768,0.9132444841219233,0.08675551587807677
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,250912,168960,81952,240446,10466,0.9582881647749012,0.04171183522509884
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,250912,168960,81952,245470,5442,0.9783111210304808,0.021688878969519192
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,capacity,4096,4096,32,set_associative,4,LRU,42,204832,204800,32,89600,115232,0.4374316513044837,0.5625683486955163
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,capacity,16384,16384,32,set_associative,4,LRU,42,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,capacity,65536,65536,32,set_associative,4,LRU,42,204832,204800,32,100802,104030,0.4921203718169036,0.5078796281830964
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,capacity,262144,262144,32,set_associative,4,LRU,42,204832,204800,32,100814,104018,0.4921789564130605,0.5078210435869396
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,block_size,16,16384,16,set_associative,4,LRU,42,204832,204800,32,99900,104932,0.4877167630057804,0.5122832369942196
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,block_size,32,16384,32,set_associative,4,LRU,42,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,block_size,64,16384,64,set_associative,4,LRU,42,204832,204800,32,101250,103582,0.49430753007342604,0.505692469926574
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,block_size,128,16384,128,set_associative,4,LRU,42,204832,204800,32,101450,103382,0.49528394000937354,0.5047160599906265
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,associativity,1,16384,32,direct_mapped,1,LRU,42,204832,204800,32,100632,104200,0.4912904233713482,0.5087095766286518
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,associativity,2,16384,32,set_associative,2,LRU,42,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,associativity,4,16384,32,set_associative,4,LRU,42,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,associativity,8,16384,32,set_associative,8,LRU,42,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,associativity,full,16384,32,fully_associative,512,LRU,42,204832,204800,32,89600,115232,0.4374316513044837,0.5625683486955163
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,replacement,LRU,16384,32,set_associative,4,LRU,7,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,replacement,FIFO,16384,32,set_associative,4,FIFO,7,204832,204800,32,100800,104032,0.4921106077175441,0.5078893922824559
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,replacement,Random,16384,32,set_associative,4,Random,7,204832,204800,32,100452,104380,0.4904116544289955,0.5095883455710045
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,random_seed,11,16384,32,set_associative,4,Random,11,204832,204800,32,100387,104445,0.49009432119981255,0.5099056788001874
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,random_seed,23,16384,32,set_associative,4,Random,23,204832,204800,32,100374,104458,0.49003085455397594,0.509969145446024
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,random_seed,37,16384,32,set_associative,4,Random,37,204832,204800,32,100384,104448,0.4900796750507733,0.5099203249492267
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,random_seed,53,16384,32,set_associative,4,Random,53,204832,204800,32,100425,104407,0.49027983908764255,0.5097201609123574
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,204832,204800,32,76496,128336,0.37345727230120296,0.626542727698797
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,204832,204800,32,76800,128032,0.3749414154038431,0.6250585845961568
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,204832,204800,32,94496,110336,0.4613341665364787,0.5386658334635214
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,204832,204800,32,96000,108832,0.46867676925480395,0.531323230745196
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,204832,204800,32,99884,104948,0.4876386502109045,0.5123613497890954
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,204832,204800,32,99906,104926,0.4877460553038588,0.5122539446961413
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,204832,204800,32,101154,103678,0.4938388533041712,0.5061611466958288
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,204832,204800,32,101250,103582,0.49430753007342604,0.505692469926574
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,capacity,4096,4096,32,set_associative,4,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,capacity,16384,16384,32,set_associative,4,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,capacity,65536,65536,32,set_associative,4,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,capacity,262144,262144,32,set_associative,4,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,block_size,16,16384,16,set_associative,4,LRU,42,313632,211200,102432,286424,27208,0.9132486480971329,0.08675135190286705
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,block_size,32,16384,32,set_associative,4,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,block_size,64,16384,64,set_associative,4,LRU,42,313632,211200,102432,306830,6802,0.9783121620242833,0.021687837975716762
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,block_size,128,16384,128,set_associative,4,LRU,42,313632,211200,102432,307030,6602,0.9789498520559127,0.021050147944087338
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,associativity,1,16384,32,direct_mapped,1,LRU,42,313632,211200,102432,293951,19681,0.9372481124375064,0.06275188756249363
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,associativity,2,16384,32,set_associative,2,LRU,42,313632,211200,102432,300020,13612,0.9565988164473013,0.0434011835526987
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,associativity,4,16384,32,set_associative,4,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,associativity,8,16384,32,set_associative,8,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,associativity,full,16384,32,fully_associative,512,LRU,42,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,replacement,LRU,16384,32,set_associative,4,LRU,7,313632,211200,102432,300028,13604,0.9566243240485665,0.043375675951433525
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,replacement,FIFO,16384,32,set_associative,4,FIFO,7,313632,211200,102432,299626,14006,0.9553425670849913,0.04465743291500867
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,replacement,Random,16384,32,set_associative,4,Random,7,313632,211200,102432,299418,14214,0.9546793694520967,0.04532063054790327
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,random_seed,11,16384,32,set_associative,4,Random,11,313632,211200,102432,299489,14143,0.9549057494133252,0.04509425058667483
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,random_seed,23,16384,32,set_associative,4,Random,23,313632,211200,102432,299423,14209,0.9546953117028875,0.04530468829711254
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,random_seed,37,16384,32,set_associative,4,Random,37,313632,211200,102432,299455,14177,0.9547973421079482,0.04520265789205183
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,random_seed,53,16384,32,set_associative,4,Random,53,313632,211200,102432,299472,14160,0.9548515457606367,0.04514845423936333
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,313632,211200,102432,263756,49876,0.8409728599122539,0.15902714008774615
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,313632,211200,102432,286424,27208,0.9132486480971329,0.08675135190286705
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,313632,211200,102432,281720,31912,0.8982501785532089,0.10174982144679115
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,313632,211200,102432,306830,6802,0.9783121620242833,0.021687837975716762
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,313632,211200,102432,284968,28664,0.9086062646668708,0.09139373533312928
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,313632,211200,102432,286424,27208,0.9132486480971329,0.08675135190286705
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,313632,211200,102432,305216,8416,0.9731660034690338,0.026833996530966228
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,313632,211200,102432,306830,6802,0.9783121620242833,0.021687837975716762
+array_n50000.trace,traversal,array,50000,full workload,50000,capacity,4096,4096,32,set_associative,4,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,capacity,16384,16384,32,set_associative,4,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,capacity,65536,65536,32,set_associative,4,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,capacity,262144,262144,32,set_associative,4,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,block_size,16,16384,16,set_associative,4,LRU,42,50000,50000,0,37500,12500,0.75,0.25
+array_n50000.trace,traversal,array,50000,full workload,50000,block_size,32,16384,32,set_associative,4,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,block_size,64,16384,64,set_associative,4,LRU,42,50000,50000,0,46875,3125,0.9375,0.0625
+array_n50000.trace,traversal,array,50000,full workload,50000,block_size,128,16384,128,set_associative,4,LRU,42,50000,50000,0,48437,1563,0.96874,0.03126
+array_n50000.trace,traversal,array,50000,full workload,50000,associativity,1,16384,32,direct_mapped,1,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,associativity,2,16384,32,set_associative,2,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,associativity,4,16384,32,set_associative,4,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,associativity,8,16384,32,set_associative,8,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,associativity,full,16384,32,fully_associative,512,LRU,42,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,replacement,LRU,16384,32,set_associative,4,LRU,7,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,replacement,FIFO,16384,32,set_associative,4,FIFO,7,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,replacement,Random,16384,32,set_associative,4,Random,7,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,random_seed,11,16384,32,set_associative,4,Random,11,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,random_seed,23,16384,32,set_associative,4,Random,23,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,random_seed,37,16384,32,set_associative,4,Random,37,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,random_seed,53,16384,32,set_associative,4,Random,53,50000,50000,0,43750,6250,0.875,0.125
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,50000,50000,0,37500,12500,0.75,0.25
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,50000,50000,0,37500,12500,0.75,0.25
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,50000,50000,0,46875,3125,0.9375,0.0625
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,50000,50000,0,46875,3125,0.9375,0.0625
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,50000,50000,0,37500,12500,0.75,0.25
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,50000,50000,0,37500,12500,0.75,0.25
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,50000,50000,0,46875,3125,0.9375,0.0625
+array_n50000.trace,traversal,array,50000,full workload,50000,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,50000,50000,0,46875,3125,0.9375,0.0625
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,capacity,4096,4096,32,set_associative,4,LRU,42,100000,100000,0,50119,49881,0.50119,0.49881
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,capacity,16384,16384,32,set_associative,4,LRU,42,100000,100000,0,50521,49479,0.50521,0.49479
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,capacity,65536,65536,32,set_associative,4,LRU,42,100000,100000,0,52025,47975,0.52025,0.47975
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,capacity,262144,262144,32,set_associative,4,LRU,42,100000,100000,0,58195,41805,0.58195,0.41805
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,block_size,16,16384,16,set_associative,4,LRU,42,100000,100000,0,50000,50000,0.5,0.5
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,block_size,32,16384,32,set_associative,4,LRU,42,100000,100000,0,50521,49479,0.50521,0.49479
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,block_size,64,16384,64,set_associative,4,LRU,42,100000,100000,0,50780,49220,0.5078,0.4922
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,block_size,128,16384,128,set_associative,4,LRU,42,100000,100000,0,50890,49110,0.5089,0.4911
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,associativity,1,16384,32,direct_mapped,1,LRU,42,100000,100000,0,50539,49461,0.50539,0.49461
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,associativity,2,16384,32,set_associative,2,LRU,42,100000,100000,0,50535,49465,0.50535,0.49465
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,associativity,4,16384,32,set_associative,4,LRU,42,100000,100000,0,50521,49479,0.50521,0.49479
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,associativity,8,16384,32,set_associative,8,LRU,42,100000,100000,0,50513,49487,0.50513,0.49487
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,associativity,full,16384,32,fully_associative,512,LRU,42,100000,100000,0,50509,49491,0.50509,0.49491
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,replacement,LRU,16384,32,set_associative,4,LRU,7,100000,100000,0,50521,49479,0.50521,0.49479
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,replacement,FIFO,16384,32,set_associative,4,FIFO,7,100000,100000,0,50523,49477,0.50523,0.49477
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,replacement,Random,16384,32,set_associative,4,Random,7,100000,100000,0,50522,49478,0.50522,0.49478
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,random_seed,11,16384,32,set_associative,4,Random,11,100000,100000,0,50513,49487,0.50513,0.49487
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,random_seed,23,16384,32,set_associative,4,Random,23,100000,100000,0,50514,49486,0.50514,0.49486
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,random_seed,37,16384,32,set_associative,4,Random,37,100000,100000,0,50495,49505,0.50495,0.49505
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,random_seed,53,16384,32,set_associative,4,Random,53,100000,100000,0,50513,49487,0.50513,0.49487
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,100000,100000,0,50000,50000,0.5,0.5
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,100000,100000,0,50000,50000,0.5,0.5
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,100000,100000,0,50197,49803,0.50197,0.49803
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,100000,100000,0,50185,49815,0.50185,0.49815
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,100000,100000,0,50000,50000,0.5,0.5
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,100000,100000,0,50000,50000,0.5,0.5
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,100000,100000,0,52998,47002,0.52998,0.47002
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,100000,100000,0,53049,46951,0.53049,0.46951
+linear_search_n50000.trace,search,linear,50000,full workload,137502,capacity,4096,4096,32,set_associative,4,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,capacity,16384,16384,32,set_associative,4,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,capacity,65536,65536,32,set_associative,4,LRU,42,137502,137502,0,121876,15626,0.8863580166106675,0.11364198338933251
+linear_search_n50000.trace,search,linear,50000,full workload,137502,capacity,262144,262144,32,set_associative,4,LRU,42,137502,137502,0,131252,6250,0.9545461156928626,0.04545388430713735
+linear_search_n50000.trace,search,linear,50000,full workload,137502,block_size,16,16384,16,set_associative,4,LRU,42,137502,137502,0,103125,34377,0.7499890910677662,0.2500109089322337
+linear_search_n50000.trace,search,linear,50000,full workload,137502,block_size,32,16384,32,set_associative,4,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,block_size,64,16384,64,set_associative,4,LRU,42,137502,137502,0,128907,8595,0.9374918183008247,0.06250818169917528
+linear_search_n50000.trace,search,linear,50000,full workload,137502,block_size,128,16384,128,set_associative,4,LRU,42,137502,137502,0,133203,4299,0.9687350002181786,0.03126499978182135
+linear_search_n50000.trace,search,linear,50000,full workload,137502,associativity,1,16384,32,direct_mapped,1,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,associativity,2,16384,32,set_associative,2,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,associativity,4,16384,32,set_associative,4,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,associativity,8,16384,32,set_associative,8,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,associativity,full,16384,32,fully_associative,512,LRU,42,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,replacement,LRU,16384,32,set_associative,4,LRU,7,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,replacement,FIFO,16384,32,set_associative,4,FIFO,7,137502,137502,0,120313,17189,0.8749909092231386,0.12500909077686143
+linear_search_n50000.trace,search,linear,50000,full workload,137502,replacement,Random,16384,32,set_associative,4,Random,7,137502,137502,0,120399,17103,0.8756163546712048,0.12438364532879521
+linear_search_n50000.trace,search,linear,50000,full workload,137502,random_seed,11,16384,32,set_associative,4,Random,11,137502,137502,0,120389,17113,0.8755436284563134,0.12445637154368663
+linear_search_n50000.trace,search,linear,50000,full workload,137502,random_seed,23,16384,32,set_associative,4,Random,23,137502,137502,0,120393,17109,0.87557271894227,0.12442728105773007
+linear_search_n50000.trace,search,linear,50000,full workload,137502,random_seed,37,16384,32,set_associative,4,Random,37,137502,137502,0,120396,17106,0.8755945368067374,0.12440546319326265
+linear_search_n50000.trace,search,linear,50000,full workload,137502,random_seed,53,16384,32,set_associative,4,Random,53,137502,137502,0,120383,17119,0.8754999927273786,0.12450000727262149
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,137502,137502,0,103125,34377,0.7499890910677662,0.2500109089322337
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,137502,137502,0,103125,34377,0.7499890910677662,0.2500109089322337
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,137502,137502,0,128907,8595,0.9374918183008247,0.06250818169917528
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,137502,137502,0,128907,8595,0.9374918183008247,0.06250818169917528
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,137502,137502,0,108192,29310,0.7868394641532487,0.21316053584675132
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,137502,137502,0,106251,31251,0.7727233058428241,0.22727669415717588
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,137502,137502,0,130174,7328,0.9467062297275676,0.0532937702724324
+linear_search_n50000.trace,search,linear,50000,full workload,137502,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,137502,137502,0,129689,7813,0.9431790083053337,0.056820991694666256
+binary_search_n50000.trace,search,binary,50000,full workload,62,capacity,4096,4096,32,set_associative,4,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,capacity,16384,16384,32,set_associative,4,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,capacity,65536,65536,32,set_associative,4,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,capacity,262144,262144,32,set_associative,4,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,block_size,16,16384,16,set_associative,4,LRU,42,62,62,0,23,39,0.3709677419354839,0.6290322580645161
+binary_search_n50000.trace,search,binary,50000,full workload,62,block_size,32,16384,32,set_associative,4,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,block_size,64,16384,64,set_associative,4,LRU,42,62,62,0,31,31,0.5,0.5
+binary_search_n50000.trace,search,binary,50000,full workload,62,block_size,128,16384,128,set_associative,4,LRU,42,62,62,0,32,30,0.5161290322580645,0.4838709677419355
+binary_search_n50000.trace,search,binary,50000,full workload,62,associativity,1,16384,32,direct_mapped,1,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,associativity,2,16384,32,set_associative,2,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,associativity,4,16384,32,set_associative,4,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,associativity,8,16384,32,set_associative,8,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,associativity,full,16384,32,fully_associative,512,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,replacement,LRU,16384,32,set_associative,4,LRU,7,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,replacement,FIFO,16384,32,set_associative,4,FIFO,7,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,replacement,Random,16384,32,set_associative,4,Random,7,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,random_seed,11,16384,32,set_associative,4,Random,11,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,random_seed,23,16384,32,set_associative,4,Random,23,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,random_seed,37,16384,32,set_associative,4,Random,37,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,random_seed,53,16384,32,set_associative,4,Random,53,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,62,62,0,23,39,0.3709677419354839,0.6290322580645161
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,62,62,0,23,39,0.3709677419354839,0.6290322580645161
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,62,62,0,27,35,0.43548387096774194,0.5645161290322581
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,62,62,0,31,31,0.5,0.5
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,62,62,0,23,39,0.3709677419354839,0.6290322580645161
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,62,62,0,23,39,0.3709677419354839,0.6290322580645161
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,62,62,0,31,31,0.5,0.5
+binary_search_n50000.trace,search,binary,50000,full workload,62,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,62,62,0,31,31,0.5,0.5
+array_n75000.trace,traversal,array,75000,full workload,75000,capacity,4096,4096,32,set_associative,4,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,capacity,16384,16384,32,set_associative,4,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,capacity,65536,65536,32,set_associative,4,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,capacity,262144,262144,32,set_associative,4,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,block_size,16,16384,16,set_associative,4,LRU,42,75000,75000,0,56250,18750,0.75,0.25
+array_n75000.trace,traversal,array,75000,full workload,75000,block_size,32,16384,32,set_associative,4,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,block_size,64,16384,64,set_associative,4,LRU,42,75000,75000,0,70312,4688,0.9374933333333333,0.06250666666666667
+array_n75000.trace,traversal,array,75000,full workload,75000,block_size,128,16384,128,set_associative,4,LRU,42,75000,75000,0,72656,2344,0.9687466666666666,0.031253333333333334
+array_n75000.trace,traversal,array,75000,full workload,75000,associativity,1,16384,32,direct_mapped,1,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,associativity,2,16384,32,set_associative,2,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,associativity,4,16384,32,set_associative,4,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,associativity,8,16384,32,set_associative,8,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,associativity,full,16384,32,fully_associative,512,LRU,42,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,replacement,LRU,16384,32,set_associative,4,LRU,7,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,replacement,FIFO,16384,32,set_associative,4,FIFO,7,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,replacement,Random,16384,32,set_associative,4,Random,7,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,random_seed,11,16384,32,set_associative,4,Random,11,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,random_seed,23,16384,32,set_associative,4,Random,23,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,random_seed,37,16384,32,set_associative,4,Random,37,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,random_seed,53,16384,32,set_associative,4,Random,53,75000,75000,0,65625,9375,0.875,0.125
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,75000,75000,0,56250,18750,0.75,0.25
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,75000,75000,0,56250,18750,0.75,0.25
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,75000,75000,0,70312,4688,0.9374933333333333,0.06250666666666667
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,75000,75000,0,70312,4688,0.9374933333333333,0.06250666666666667
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,75000,75000,0,56250,18750,0.75,0.25
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,75000,75000,0,56250,18750,0.75,0.25
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,75000,75000,0,70312,4688,0.9374933333333333,0.06250666666666667
+array_n75000.trace,traversal,array,75000,full workload,75000,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,75000,75000,0,70312,4688,0.9374933333333333,0.06250666666666667
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,capacity,4096,4096,32,set_associative,4,LRU,42,150000,150000,0,75122,74878,0.5008133333333333,0.49918666666666667
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,capacity,16384,16384,32,set_associative,4,LRU,42,150000,150000,0,75508,74492,0.5033866666666666,0.49661333333333335
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,capacity,65536,65536,32,set_associative,4,LRU,42,150000,150000,0,77105,72895,0.5140333333333333,0.48596666666666666
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,capacity,262144,262144,32,set_associative,4,LRU,42,150000,150000,0,83334,66666,0.55556,0.44444
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,block_size,16,16384,16,set_associative,4,LRU,42,150000,150000,0,75000,75000,0.5,0.5
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,block_size,32,16384,32,set_associative,4,LRU,42,150000,150000,0,75508,74492,0.5033866666666666,0.49661333333333335
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,block_size,64,16384,64,set_associative,4,LRU,42,150000,150000,0,75725,74275,0.5048333333333334,0.49516666666666664
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,block_size,128,16384,128,set_associative,4,LRU,42,150000,150000,0,75851,74149,0.5056733333333333,0.4943266666666667
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,associativity,1,16384,32,direct_mapped,1,LRU,42,150000,150000,0,75492,74508,0.50328,0.49672
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,associativity,2,16384,32,set_associative,2,LRU,42,150000,150000,0,75505,74495,0.5033666666666666,0.4966333333333333
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,associativity,4,16384,32,set_associative,4,LRU,42,150000,150000,0,75508,74492,0.5033866666666666,0.49661333333333335
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,associativity,8,16384,32,set_associative,8,LRU,42,150000,150000,0,75496,74504,0.5033066666666667,0.4966933333333333
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,associativity,full,16384,32,fully_associative,512,LRU,42,150000,150000,0,75510,74490,0.5034,0.4966
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,replacement,LRU,16384,32,set_associative,4,LRU,7,150000,150000,0,75508,74492,0.5033866666666666,0.49661333333333335
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,replacement,FIFO,16384,32,set_associative,4,FIFO,7,150000,150000,0,75510,74490,0.5034,0.4966
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,replacement,Random,16384,32,set_associative,4,Random,7,150000,150000,0,75520,74480,0.5034666666666666,0.4965333333333333
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,random_seed,11,16384,32,set_associative,4,Random,11,150000,150000,0,75521,74479,0.5034733333333333,0.49652666666666667
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,random_seed,23,16384,32,set_associative,4,Random,23,150000,150000,0,75549,74451,0.50366,0.49634
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,random_seed,37,16384,32,set_associative,4,Random,37,150000,150000,0,75497,74503,0.5033133333333333,0.49668666666666667
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,random_seed,53,16384,32,set_associative,4,Random,53,150000,150000,0,75533,74467,0.5035533333333333,0.49644666666666665
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,150000,150000,0,75000,75000,0.5,0.5
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,150000,150000,0,75000,75000,0.5,0.5
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,150000,150000,0,75181,74819,0.5012066666666667,0.4987933333333333
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,150000,150000,0,75180,74820,0.5012,0.4988
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,150000,150000,0,75000,75000,0.5,0.5
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,150000,150000,0,75000,75000,0.5,0.5
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,150000,150000,0,78018,71982,0.52012,0.47988
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,150000,150000,0,77997,72003,0.51998,0.48002
+linear_search_n75000.trace,search,linear,75000,full workload,206252,capacity,4096,4096,32,set_associative,4,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,capacity,16384,16384,32,set_associative,4,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,capacity,65536,65536,32,set_associative,4,LRU,42,206252,206252,0,181334,24918,0.8791866260690805,0.12081337393091945
+linear_search_n75000.trace,search,linear,75000,full workload,206252,capacity,262144,262144,32,set_associative,4,LRU,42,206252,206252,0,190962,15290,0.9258673855283828,0.07413261447161724
+linear_search_n75000.trace,search,linear,75000,full workload,206252,block_size,16,16384,16,set_associative,4,LRU,42,206252,206252,0,154688,51564,0.7499951515621667,0.2500048484378333
+linear_search_n75000.trace,search,linear,75000,full workload,206252,block_size,32,16384,32,set_associative,4,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,block_size,64,16384,64,set_associative,4,LRU,42,206252,206252,0,193360,12892,0.9374939394527083,0.06250606054729166
+linear_search_n75000.trace,search,linear,75000,full workload,206252,block_size,128,16384,128,set_associative,4,LRU,42,206252,206252,0,199806,6446,0.9687469697263542,0.03125303027364583
+linear_search_n75000.trace,search,linear,75000,full workload,206252,associativity,1,16384,32,direct_mapped,1,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,associativity,2,16384,32,set_associative,2,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,associativity,4,16384,32,set_associative,4,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,associativity,8,16384,32,set_associative,8,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,associativity,full,16384,32,fully_associative,512,LRU,42,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,replacement,LRU,16384,32,set_associative,4,LRU,7,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,replacement,FIFO,16384,32,set_associative,4,FIFO,7,206252,206252,0,180470,25782,0.8749975757810833,0.12500242421891666
+linear_search_n75000.trace,search,linear,75000,full workload,206252,replacement,Random,16384,32,set_associative,4,Random,7,206252,206252,0,180496,25756,0.8751236351647499,0.12487636483525008
+linear_search_n75000.trace,search,linear,75000,full workload,206252,random_seed,11,16384,32,set_associative,4,Random,11,206252,206252,0,180491,25761,0.8750993929755833,0.12490060702441673
+linear_search_n75000.trace,search,linear,75000,full workload,206252,random_seed,23,16384,32,set_associative,4,Random,23,206252,206252,0,180494,25758,0.8751139382890832,0.12488606171091675
+linear_search_n75000.trace,search,linear,75000,full workload,206252,random_seed,37,16384,32,set_associative,4,Random,37,206252,206252,0,180485,25767,0.8750703023485833,0.12492969765141672
+linear_search_n75000.trace,search,linear,75000,full workload,206252,random_seed,53,16384,32,set_associative,4,Random,53,206252,206252,0,180489,25763,0.8750896960999166,0.1249103039000834
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,206252,206252,0,154688,51564,0.7499951515621667,0.2500048484378333
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,206252,206252,0,154688,51564,0.7499951515621667,0.2500048484378333
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,206252,206252,0,193360,12892,0.9374939394527083,0.06250606054729166
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,206252,206252,0,193360,12892,0.9374939394527083,0.06250606054729166
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,206252,206252,0,158192,48060,0.7669840777301553,0.23301592226984466
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,206252,206252,0,156416,49836,0.7583732521381611,0.2416267478618389
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,206252,206252,0,194236,12016,0.9417411709947056,0.05825882900529449
+linear_search_n75000.trace,search,linear,75000,full workload,206252,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,206252,206252,0,193792,12460,0.939588464596707,0.06041153540329306
+binary_search_n75000.trace,search,binary,75000,full workload,66,capacity,4096,4096,32,set_associative,4,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,capacity,16384,16384,32,set_associative,4,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,capacity,65536,65536,32,set_associative,4,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,capacity,262144,262144,32,set_associative,4,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,block_size,16,16384,16,set_associative,4,LRU,42,66,66,0,26,40,0.3939393939393939,0.6060606060606061
+binary_search_n75000.trace,search,binary,75000,full workload,66,block_size,32,16384,32,set_associative,4,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,block_size,64,16384,64,set_associative,4,LRU,42,66,66,0,32,34,0.48484848484848486,0.5151515151515151
+binary_search_n75000.trace,search,binary,75000,full workload,66,block_size,128,16384,128,set_associative,4,LRU,42,66,66,0,34,32,0.5151515151515151,0.48484848484848486
+binary_search_n75000.trace,search,binary,75000,full workload,66,associativity,1,16384,32,direct_mapped,1,LRU,42,66,66,0,27,39,0.4090909090909091,0.5909090909090909
+binary_search_n75000.trace,search,binary,75000,full workload,66,associativity,2,16384,32,set_associative,2,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,associativity,4,16384,32,set_associative,4,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,associativity,8,16384,32,set_associative,8,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,associativity,full,16384,32,fully_associative,512,LRU,42,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,replacement,LRU,16384,32,set_associative,4,LRU,7,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,replacement,FIFO,16384,32,set_associative,4,FIFO,7,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,replacement,Random,16384,32,set_associative,4,Random,7,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,random_seed,11,16384,32,set_associative,4,Random,11,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,random_seed,23,16384,32,set_associative,4,Random,23,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,random_seed,37,16384,32,set_associative,4,Random,37,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,random_seed,53,16384,32,set_associative,4,Random,53,66,66,0,29,37,0.4393939393939394,0.5606060606060606
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,4096/16/1,4096,16,set_associative,1,LRU,42,66,66,0,22,44,0.3333333333333333,0.6666666666666666
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,4096/16/4,4096,16,set_associative,4,LRU,42,66,66,0,26,40,0.3939393939393939,0.6060606060606061
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,4096/64/1,4096,64,set_associative,1,LRU,42,66,66,0,26,40,0.3939393939393939,0.6060606060606061
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,4096/64/4,4096,64,set_associative,4,LRU,42,66,66,0,32,34,0.48484848484848486,0.5151515151515151
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,65536/16/1,65536,16,set_associative,1,LRU,42,66,66,0,26,40,0.3939393939393939,0.6060606060606061
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,65536/16/4,65536,16,set_associative,4,LRU,42,66,66,0,26,40,0.3939393939393939,0.6060606060606061
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,65536/64/1,65536,64,set_associative,1,LRU,42,66,66,0,32,34,0.48484848484848486,0.5151515151515151
+binary_search_n75000.trace,search,binary,75000,full workload,66,interaction,65536/64/4,65536,64,set_associative,4,LRU,42,66,66,0,32,34,0.48484848484848486,0.5151515151515151

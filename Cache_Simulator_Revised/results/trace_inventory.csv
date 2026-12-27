@@ -1,0 +1,13 @@
+trace_file,family,variant,input_size,scope,trace_length
+matrix_ijk_n2560.trace,matrix,ijk,2560,2 rows x 16 columns of output,163872
+matrix_ikj_n2560.trace,matrix,ikj,2560,2 rows x 16 columns of output,250912
+matrix_ijk_n3200.trace,matrix,ijk,3200,2 rows x 16 columns of output,204832
+matrix_ikj_n3200.trace,matrix,ikj,3200,2 rows x 16 columns of output,313632
+array_n50000.trace,traversal,array,50000,full workload,50000
+linked_list_n50000.trace,traversal,linked_list,50000,full workload,100000
+linear_search_n50000.trace,search,linear,50000,full workload,137502
+binary_search_n50000.trace,search,binary,50000,full workload,62
+array_n75000.trace,traversal,array,75000,full workload,75000
+linked_list_n75000.trace,traversal,linked_list,75000,full workload,150000
+linear_search_n75000.trace,search,linear,75000,full workload,206252
+binary_search_n75000.trace,search,binary,75000,full workload,66

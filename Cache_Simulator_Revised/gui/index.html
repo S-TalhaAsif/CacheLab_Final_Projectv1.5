@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1b">
+  <title>CacheLab · Memory Observatory</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="CacheLab home">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" fill="none"><path d="M20 3 35 11.5v17L20 37 5 28.5v-17L20 3Z" stroke="currentColor" stroke-width="2.2"/><path d="m5 11.5 15 9 15-9M20 20.5V37M12.5 7.2l15 9v8.6" stroke="currentColor" stroke-width="2.2"/></svg></span>
+        <span><strong>Cache<span>Lab</span></strong><small>MEMORY OBSERVATORY</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="side-bottom">
+        <div class="engine-card"><span class="pulse-dot"></span><div><strong>Simulation engine</strong><small id="engineStatus">Connecting locally</small></div></div>
+        <div class="side-foot"><span>COAL WORKBENCH</span><span>v2.0</span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Toggle navigation"></button>
+        <div class="crumb"><span>Workspace</span><span class="crumb-slash">/</span><strong id="crumb">Overview</strong></div>
+        <div class="top-actions">
+          <button class="search-trigger" id="searchBtn" title="Open command palette"></button>
+          <span class="local-pill"><i></i> Local session</span>
+          <button class="icon-btn" id="helpBtn" aria-label="Help"></button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"><div id="modalContent"></div></dialog>
+</body>
+</html>
