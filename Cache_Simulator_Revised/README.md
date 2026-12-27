@@ -1,5 +1,8 @@
 # Configurable Cache Simulator
 
+# STUDENTS:
+SHEIKH TALHA ASIF(25sp-012-cs)
+MAHEEMA(25sp-003-cs)
 ## CacheLab graphical interface
 
 CacheLab is an optional local dashboard for the simulator. It runs on Python’s standard library and opens in your browser.
